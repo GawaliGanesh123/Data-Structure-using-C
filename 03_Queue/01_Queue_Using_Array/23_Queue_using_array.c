@@ -14,7 +14,7 @@ int IsQueueFull()
 }
 
 int IsEmpty()
-{
+{ 
 	if(g_iRear == -1)
 		return 1;
 
