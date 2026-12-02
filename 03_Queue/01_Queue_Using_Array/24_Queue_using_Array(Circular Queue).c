@@ -8,7 +8,7 @@ typedef int BOOL;
 
 int g_iRear = -1;
 int g_iFront = 0;
-
+  
 BOOL isQueueFull(void)
 {
     if((g_iFront == 0 && g_iRear == MAX -1) || (g_iRear == g_iFront -1 && g_iRear != -1))
