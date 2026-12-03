@@ -139,7 +139,7 @@ void DeleteAll(struct node **ppHead)
         pTemp=*ppHead;
         *ppHead=pTemp->pNext;
         pTemp->pNext=NULL;
-        free(pTemp);
+        free(pTemp); 
     }
 }
 
