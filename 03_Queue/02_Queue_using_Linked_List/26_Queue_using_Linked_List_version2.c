@@ -7,7 +7,7 @@ typedef int BOOL;
 #define FALSE 0
 #define MAX 5
 
-struct node
+struct node 
 { 
     int iData;
     struct node *pNext;
