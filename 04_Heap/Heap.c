@@ -2,7 +2,7 @@
 
 void insert(int H[], int n)
 {
-    int i = n, temp;
+    int i = n, temp; 
     temp = H[i];
 
     while (i > 1 && temp > H[i/2])
