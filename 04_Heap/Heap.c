@@ -20,7 +20,7 @@ int delete(int H[], int n)
     H[1] = H[n];
     
     H[n] = val;
-    
+      
     i = 1;
     j = i * 2;
 
