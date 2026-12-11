@@ -6,7 +6,7 @@ void DirectedGraph(void)
     int Data[MAX] = {0};
     int Graph[MAX][MAX] = {0};
     int iCnt1 = 0, iCnt2 = 0, iCnt3 = 0, iSize = 0, iNoVertices = 0, iVertex = 0;
-
+ 
     printf("How many vertices you want ?\n");
     scanf("%d", &iSize);
 
