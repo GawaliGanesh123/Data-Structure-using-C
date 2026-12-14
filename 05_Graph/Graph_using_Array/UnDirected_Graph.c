@@ -18,7 +18,7 @@ void UndirectedGraph(void)
         printf("Enter %d data : ", iCnt1 + 1);
         scanf("%d", &Data[iCnt1]);
     }
-
+  
     for(iCnt1 = 0; iCnt1 < iSize; iCnt1++)
     {
         printf("\nHow many adjacent vertices for %d ?\n", Data[iCnt1]);
