@@ -12,7 +12,7 @@ void UndirectedGraph(void)
 
     if(iSize > 10)
         return;
-
+ 
     for(iCnt1 = 0; iCnt1 < iSize; iCnt1++)
     {
         printf("Enter %d data : ", iCnt1 + 1);
