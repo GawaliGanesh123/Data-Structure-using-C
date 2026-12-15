@@ -11,7 +11,7 @@ void weightedGraph(void)
     scanf("%d", &iSize);
 
     if(iSize > 10)
-        return;
+        return; 
 
     for(iCnt1 = 0; iCnt1 < iSize; iCnt1++)
     {
