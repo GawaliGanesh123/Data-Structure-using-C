@@ -7,7 +7,7 @@ struct vertex
     int iData;
     struct edge *pAdjEdge; 
 };
-
+ 
 struct edge 
 {
     struct vertex *pAdjVertex;
