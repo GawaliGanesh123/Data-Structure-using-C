@@ -5,7 +5,7 @@ struct vertex
 {
     struct vertex *pNextVertex;
     int iData;
-    struct edge *pAdjEdge;
+    struct edge *pAdjEdge; 
 };
 
 struct edge 
@@ -139,3 +139,4 @@ int main(void)
 
     return 0;
 }
+
