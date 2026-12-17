@@ -9,7 +9,7 @@ struct vertex
 };
 
 struct edge
-{
+{  
     struct vrtex *pAdjVertex;
     struct edge *pNextAdjEdge;
 };
