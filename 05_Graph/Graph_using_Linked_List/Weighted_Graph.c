@@ -6,7 +6,7 @@ struct vertex
     struct vertex *pNextVertex;
     int iData; 
     struct edge *pAdjEdge;
-};
+}; 
 
 struct edge 
 {
